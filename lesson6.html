@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English Learning App - Lesson 6</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  background: linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+/* APP */
+.app{
+  width:100%;
+  max-width:1000px;
+  background:white;
+  border-radius:25px;
+  overflow:hidden;
+  box-shadow:0 25px 60px rgba(0,0,0,0.5);
+}
+
+/* HEADER */
+.header{
+  background: linear-gradient(135deg,#3b82f6,#06b6d4,#22c55e);
+  color:white;
+  text-align:center;
+  padding:50px 30px;
+}
+
+.header h1{font-size:40px;}
+.header p{margin-top:10px;opacity:0.9;}
+
+/* CONTENT */
+.content{
+  padding:35px;
+}
+
+.title{
+  font-size:28px;
+  margin-bottom:20px;
+  color:#111827;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:15px;
+  margin-bottom:30px;
+}
+
+.card{
+  background:#ecfeff;
+  padding:18px;
+  border-radius:16px;
+  border:1px solid #a5f3fc;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.eng{
+  font-size:22px;
+  font-weight:700;
+  color:#0891b2;
+}
+
+.bn{
+  margin-top:5px;
+  font-size:15px;
+  color:#334155;
+}
+
+/* CHAT */
+.chat{
+  background: linear-gradient(135deg,#f0fdf4,#dcfce7);
+  padding:25px;
+  border-radius:20px;
+  margin-bottom:30px;
+  border:1px solid #bbf7d0;
+}
+
+.chat p{
+  font-size:18px;
+  margin:10px 0;
+  line-height:1.6;
+}
+
+/* PRACTICE */
+.practice{
+  background: linear-gradient(135deg,#22c55e,#16a34a);
+  color:white;
+  padding:30px;
+  border-radius:20px;
+}
+
+.practice h2{
+  font-size:30px;
+  margin-bottom:10px;
+}
+
+.practice p{
+  font-size:17px;
+  line-height:1.8;
+}
+
+/* BUTTONS */
+.buttons{
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+.btn{
+  display:inline-block;
+  padding:14px 25px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.btn-dark{background:#111827;color:white;}
+.btn-light{background:white;color:#16a34a;}
+
+.btn:hover{transform:scale(1.05);}
+
+@media(max-width:600px){
+  .header h1{font-size:28px;}
+  .title{font-size:22px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>English Learning App</h1>
+    <p>Lesson 6 - Travel (Beginner)</p>
+  </div>
+
+  <div class="content">
+
+    <!-- IMPORTANT WORDS -->
+    <h2 class="title">Important Words</h2>
+
+    <div class="grid">
+
+      <div class="card"><div class="eng">Go</div><div class="bn">যাওয়া</div></div>
+      <div class="card"><div class="eng">Come</div><div class="bn">আসা</div></div>
+      <div class="card"><div class="eng">Bus</div><div class="bn">বাস</div></div>
+      <div class="card"><div class="eng">Car</div><div class="bn">গাড়ি</div></div>
+      <div class="card"><div class="eng">Train</div><div class="bn">ট্রেন</div></div>
+      <div class="card"><div class="eng">Road</div><div class="bn">রাস্তা</div></div>
+      <div class="card"><div class="eng">Stop</div><div class="bn">থামা</div></div>
+      <div class="card"><div class="eng">Start</div><div class="bn">শুরু করা</div></div>
+
+    </div>
+
+    <!-- CONVERSATION WITH BOLD WORDS -->
+    <h2 class="title">Simple Conversation</h2>
+
+    <div class="chat">
+
+      <p><b>A:</b> I want to <b>go</b> to the market by <b>bus</b>.</p>
+
+      <p><b>B:</b> Yes, you can <b>go</b> by bus. The bus is coming.</p>
+
+      <p><b>A:</b> Please <b>come</b> fast, I don’t want to miss the bus.</p>
+
+      <p><b>B:</b> Don’t worry, we will <b>come</b> on time.</p>
+
+      <p><b>A:</b> I also go by <b>car</b> sometimes on this <b>road</b>.</p>
+
+      <p><b>B:</b> Yes, this <b>road</b> is good and safe.</p>
+
+      <p><b>A:</b> The bus will <b>stop</b> here.</p>
+
+      <p><b>B:</b> Yes, it will <b>stop</b> now.</p>
+
+      <p><b>A:</b> Let’s <b>start</b> our journey.</p>
+
+      <p><b>B:</b> Ok, let’s <b>start</b>.</p>
+
+    </div>
+
+    <!-- PRACTICE -->
+    <div class="practice">
+
+      <h2>Practice Time</h2>
+
+      <p>
+        1. I want to go by bus <br>
+        2. Come here fast <br>
+        3. The bus will stop <br>
+        4. This road is good <br>
+        5. Let’s start
+      </p>
+
+      <div class="buttons">
+
+        <a href="lesson5.html" class="btn btn-dark">← Lesson 5</a>
+        <a href="lesson7.html" class="btn btn-light">Lesson 7 →</a>
+
+        
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English Learning App - Lesson 17</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  background: linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+.app{
+  width:100%;
+  max-width:1000px;
+  background:white;
+  border-radius:25px;
+  overflow:hidden;
+  box-shadow:0 25px 60px rgba(0,0,0,0.5);
+}
+
+.header{
+  background: linear-gradient(135deg,#f97316,#ef4444,#f59e0b);
+  color:white;
+  text-align:center;
+  padding:50px 30px;
+}
+
+.header h1{font-size:40px;}
+.header p{margin-top:10px;opacity:0.9;}
+
+.content{
+  padding:35px;
+}
+
+.title{
+  font-size:28px;
+  margin-bottom:20px;
+  color:#111827;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:15px;
+  margin-bottom:30px;
+}
+
+.card{
+  background:#fff7ed;
+  padding:18px;
+  border-radius:16px;
+  border:1px solid #fed7aa;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.eng{
+  font-size:22px;
+  font-weight:700;
+  color:#ea580c;
+}
+
+.bn{
+  margin-top:5px;
+  font-size:15px;
+  color:#334155;
+}
+
+.chat{
+  background: linear-gradient(135deg,#ecfeff,#cffafe);
+  padding:25px;
+  border-radius:20px;
+  margin-bottom:30px;
+  border:1px solid #a5f3fc;
+}
+
+.chat p{
+  font-size:18px;
+  margin:10px 0;
+  line-height:1.6;
+}
+
+.chat b{
+  font-weight:700;
+  color:#0f172a;
+}
+
+.practice{
+  background: linear-gradient(135deg,#16a34a,#22c55e);
+  color:white;
+  padding:30px;
+  border-radius:20px;
+}
+
+.practice h2{
+  font-size:30px;
+  margin-bottom:10px;
+}
+
+.practice p{
+  font-size:17px;
+  line-height:1.8;
+}
+
+.buttons{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+.btn{
+  display:inline-block;
+  padding:14px 25px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.btn-prev{
+  background:#111827;
+  color:white;
+}
+
+.btn-next{
+  background:white;
+  color:#16a34a;
+}
+
+.btn:hover{
+  transform:scale(1.05);
+}
+
+@media(max-width:600px){
+  .header h1{font-size:28px;}
+  .title{font-size:22px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+  <div class="header">
+    <h1>English Learning App</h1>
+    <p>Lesson 17 - Daily Routine</p>
+  </div>
+
+  <div class="content">
+
+    <h2 class="title">Important Words</h2>
+
+    <div class="grid">
+
+      <div class="card"><div class="eng">Wake up</div><div class="bn">জাগা</div></div>
+      <div class="card"><div class="eng">Brush</div><div class="bn">দাঁত মাজা</div></div>
+      <div class="card"><div class="eng">Breakfast</div><div class="bn">নাস্তা</div></div>
+      <div class="card"><div class="eng">Go</div><div class="bn">যাওয়া</div></div>
+      <div class="card"><div class="eng">School</div><div class="bn">স্কুল</div></div>
+      <div class="card"><div class="eng">Study</div><div class="bn">পড়াশোনা</div></div>
+      <div class="card"><div class="eng">Play</div><div class="bn">খেলা</div></div>
+      <div class="card"><div class="eng">Sleep</div><div class="bn">ঘুম</div></div>
+
+    </div>
+
+    <h2 class="title">Daily Routine Conversation</h2>
+
+    <div class="chat">
+
+      <p>A: I <b>wake up</b> early in the morning.</p>
+      <p>B: What do you do after waking up?</p>
+      <p>A: I <b>brush</b> my teeth and take breakfast.</p>
+      <p>B: Then do you go to school?</p>
+      <p>A: Yes, I go to <b>school</b> and study.</p>
+      <p>B: What do you do after school?</p>
+      <p>A: I play with my friends and then <b>sleep</b>.</p>
+
+    </div>
+
+    <div class="practice">
+
+      <h2>Practice Time</h2>
+
+      <p>
+        1. I wake up early <br>
+        2. I brush my teeth <br>
+        3. I go to school <br>
+        4. I play with friends <br>
+        5. I sleep at night
+      </p>
+
+      <div class="buttons">
+
+        <a href="lesson16.html" class="btn btn-prev">← Lesson 16</a>
+        <a href="lesson18.html" class="btn btn-next">Lesson 18 →</a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

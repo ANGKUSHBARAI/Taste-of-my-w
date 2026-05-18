@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English Learning App - Lesson 10</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  background: linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+/* APP */
+.app{
+  width:100%;
+  max-width:1000px;
+  background:white;
+  border-radius:25px;
+  overflow:hidden;
+  box-shadow:0 25px 60px rgba(0,0,0,0.5);
+}
+
+/* HEADER */
+.header{
+  background: linear-gradient(135deg,#6366f1,#06b6d4,#22c55e);
+  color:white;
+  text-align:center;
+  padding:50px 30px;
+}
+
+.header h1{font-size:40px;}
+.header p{margin-top:10px;opacity:0.9;}
+
+/* CONTENT */
+.content{
+  padding:35px;
+}
+
+.title{
+  font-size:28px;
+  margin-bottom:20px;
+  color:#111827;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:15px;
+  margin-bottom:30px;
+}
+
+.card{
+  background:#eef2ff;
+  padding:18px;
+  border-radius:16px;
+  border:1px solid #c7d2fe;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.eng{
+  font-size:22px;
+  font-weight:700;
+  color:#4f46e5;
+}
+
+.bn{
+  margin-top:5px;
+  font-size:15px;
+  color:#334155;
+}
+
+/* CHAT */
+.chat{
+  background: linear-gradient(135deg,#f0fdf4,#dcfce7);
+  padding:25px;
+  border-radius:20px;
+  margin-bottom:30px;
+  border:1px solid #bbf7d0;
+}
+
+.chat p{
+  font-size:18px;
+  margin:10px 0;
+  line-height:1.6;
+}
+
+/* PRACTICE */
+.practice{
+  background: linear-gradient(135deg,#22c55e,#16a34a);
+  color:white;
+  padding:30px;
+  border-radius:20px;
+}
+
+.practice h2{
+  font-size:30px;
+  margin-bottom:10px;
+}
+
+.practice p{
+  font-size:17px;
+  line-height:1.8;
+}
+
+/* BUTTONS */
+.buttons{
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+.btn{
+  display:inline-block;
+  padding:14px 25px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.btn-dark{background:#111827;color:white;}
+.btn-light{background:white;color:#16a34a;}
+
+.btn:hover{transform:scale(1.05);}
+
+@media(max-width:600px){
+  .header h1{font-size:28px;}
+  .title{font-size:22px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>English Learning App</h1>
+    <p>Lesson 10 - Daily Routine & Time</p>
+  </div>
+
+  <div class="content">
+
+    <!-- IMPORTANT WORDS -->
+    <h2 class="title">Important Words</h2>
+
+    <div class="grid">
+
+      <div class="card"><div class="eng">Morning</div><div class="bn">সকাল</div></div>
+      <div class="card"><div class="eng">Night</div><div class="bn">রাত</div></div>
+      <div class="card"><div class="eng">Wake</div><div class="bn">জাগা</div></div>
+      <div class="card"><div class="eng">Sleep</div><div class="bn">ঘুম</div></div>
+      <div class="card"><div class="eng">Eat</div><div class="bn">খাওয়া</div></div>
+      <div class="card"><div class="eng">School</div><div class="bn">স্কুল</div></div>
+      <div class="card"><div class="eng">Work</div><div class="bn">কাজ</div></div>
+      <div class="card"><div class="eng">Time</div><div class="bn">সময়</div></div>
+
+    </div>
+
+    <!-- CONVERSATION -->
+    <h2 class="title">Daily Routine Conversation</h2>
+
+    <div class="chat">
+
+      <p><b>A:</b> I <b>wake</b> up early in the <b>morning</b>.</p>
+
+      <p><b>B:</b> That is good. I also wake up in the morning.</p>
+
+      <p><b>A:</b> I <b>eat</b> breakfast after I wake up.</p>
+
+      <p><b>B:</b> I go to <b>school</b> after breakfast.</p>
+
+      <p><b>A:</b> I also go to school and <b>work</b> hard in class.</p>
+
+      <p><b>B:</b> Yes, we must work hard every day.</p>
+
+      <p><b>A:</b> I come home in the evening and take rest.</p>
+
+      <p><b>B:</b> I do homework at home.</p>
+
+      <p><b>A:</b> I <b>sleep</b> early at <b>night</b>.</p>
+
+      <p><b>B:</b> Good sleep is important for good health and <b>time</b>.</p>
+
+      <p><b>A:</b> Yes, we should use time well every day.</p>
+
+    </div>
+
+    <!-- PRACTICE -->
+    <div class="practice">
+
+      <h2>Practice Time</h2>
+
+      <p>
+        1. I wake up in the morning <br>
+        2. I eat breakfast <br>
+        3. I go to school <br>
+        4. I work hard <br>
+        5. I sleep at night <br>
+        6. I use my time well
+      </p>
+
+      <div class="buttons">
+
+        <a href="lesson9.html" class="btn btn-dark">← Lesson 9</a>
+        <a href="./lesson11.html" class="btn btn-light">Lesson 11 →</a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

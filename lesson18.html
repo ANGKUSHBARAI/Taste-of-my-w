@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English Learning App - Lesson 18</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  background: linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+.app{
+  width:100%;
+  max-width:1000px;
+  background:white;
+  border-radius:25px;
+  overflow:hidden;
+  box-shadow:0 25px 60px rgba(0,0,0,0.5);
+}
+
+.header{
+  background: linear-gradient(135deg,#ef4444,#f97316,#f59e0b);
+  color:white;
+  text-align:center;
+  padding:50px 30px;
+}
+
+.header h1{font-size:40px;}
+.header p{margin-top:10px;opacity:0.9;}
+
+.content{
+  padding:35px;
+}
+
+.title{
+  font-size:28px;
+  margin-bottom:20px;
+  color:#111827;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:15px;
+  margin-bottom:30px;
+}
+
+.card{
+  background:#fff7ed;
+  padding:18px;
+  border-radius:16px;
+  border:1px solid #fed7aa;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.eng{
+  font-size:22px;
+  font-weight:700;
+  color:#ea580c;
+}
+
+.bn{
+  margin-top:5px;
+  font-size:15px;
+  color:#334155;
+}
+
+.chat{
+  background: linear-gradient(135deg,#ecfeff,#cffafe);
+  padding:25px;
+  border-radius:20px;
+  margin-bottom:30px;
+  border:1px solid #a5f3fc;
+}
+
+.chat p{
+  font-size:18px;
+  margin:10px 0;
+  line-height:1.6;
+}
+
+.chat b{
+  font-weight:700;
+  color:#0f172a;
+}
+
+.practice{
+  background: linear-gradient(135deg,#16a34a,#22c55e);
+  color:white;
+  padding:30px;
+  border-radius:20px;
+}
+
+.practice h2{
+  font-size:30px;
+  margin-bottom:10px;
+}
+
+.practice p{
+  font-size:17px;
+  line-height:1.8;
+}
+
+/* BUTTONS */
+.buttons{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+.btn{
+  display:inline-block;
+  padding:14px 25px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.btn-prev{
+  background:#111827;
+  color:white;
+}
+
+.btn-next{
+  background:white;
+  color:#16a34a;
+}
+
+.btn:hover{
+  transform:scale(1.05);
+}
+
+@media(max-width:600px){
+  .header h1{font-size:28px;}
+  .title{font-size:22px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+  <div class="header">
+    <h1>English Learning App</h1>
+    <p>Lesson 18 - Healthy Food</p>
+  </div>
+
+  <div class="content">
+
+    <h2 class="title">Important Words</h2>
+
+    <div class="grid">
+
+      <div class="card"><div class="eng">Food</div><div class="bn">খাবার</div></div>
+      <div class="card"><div class="eng">Fruit</div><div class="bn">ফল</div></div>
+      <div class="card"><div class="eng">Vegetable</div><div class="bn">সবজি</div></div>
+      <div class="card"><div class="eng">Water</div><div class="bn">পানি</div></div>
+      <div class="card"><div class="eng">Healthy</div><div class="bn">স্বাস্থ্যকর</div></div>
+      <div class="card"><div class="eng">Breakfast</div><div class="bn">নাস্তা</div></div>
+      <div class="card"><div class="eng">Lunch</div><div class="bn">দুপুরের খাবার</div></div>
+      <div class="card"><div class="eng">Dinner</div><div class="bn">রাতের খাবার</div></div>
+
+    </div>
+
+    <h2 class="title">Healthy Food Conversation</h2>
+
+    <div class="chat">
+
+      <p>A: I like eating <b>healthy food</b>.</p>
+      <p>B: What do you eat every day?</p>
+      <p>A: I eat <b>fruit</b> and <b>vegetables</b>.</p>
+      <p>B: Do you drink water regularly?</p>
+      <p>A: Yes, I drink a lot of <b>water</b>.</p>
+      <p>B: That is a good habit.</p>
+      <p>A: Healthy food gives us energy.</p>
+
+    </div>
+
+    <div class="practice">
+
+      <h2>Practice Time</h2>
+
+      <p>
+        1. I eat fruit daily <br>
+        2. I drink water <br>
+        3. I eat vegetables <br>
+        4. Healthy food is good <br>
+        5. I stay healthy
+      </p>
+
+      <div class="buttons">
+
+        <a href="lesson17.html" class="btn btn-prev">← Lesson 17</a>
+        <a href="lesson19.html" class="btn btn-next">Lesson 19 →</a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

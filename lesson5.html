@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English Learning App - Lesson 5</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  background: linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+/* MAIN APP */
+.app{
+  width:100%;
+  max-width:1000px;
+  background:white;
+  border-radius:25px;
+  overflow:hidden;
+  box-shadow:0 25px 60px rgba(0,0,0,0.5);
+}
+
+/* HEADER */
+.header{
+  background: linear-gradient(135deg,#f59e0b,#ef4444,#ec4899);
+  color:white;
+  text-align:center;
+  padding:50px 30px;
+}
+
+.header h1{
+  font-size:40px;
+}
+
+.header p{
+  margin-top:10px;
+  opacity:0.9;
+}
+
+/* CONTENT */
+.content{
+  padding:35px;
+}
+
+.title{
+  font-size:28px;
+  margin-bottom:20px;
+  color:#111827;
+}
+
+/* WORD GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:15px;
+  margin-bottom:30px;
+}
+
+.card{
+  background:#fff7ed;
+  padding:18px;
+  border-radius:16px;
+  border:1px solid #fed7aa;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.eng{
+  font-size:22px;
+  font-weight:700;
+  color:#ea580c;
+}
+
+.bn{
+  margin-top:5px;
+  font-size:15px;
+  color:#334155;
+}
+
+/* CONVERSATION */
+.chat{
+  background: linear-gradient(135deg,#ecfeff,#e0f2fe);
+  padding:25px;
+  border-radius:20px;
+  margin-bottom:30px;
+  border:1px solid #bae6fd;
+}
+
+.chat p{
+  font-size:18px;
+  margin:10px 0;
+  line-height:1.6;
+}
+
+/* PRACTICE */
+.practice{
+  background: linear-gradient(135deg,#22c55e,#16a34a);
+  color:white;
+  padding:30px;
+  border-radius:20px;
+}
+
+.practice h2{
+  font-size:30px;
+  margin-bottom:10px;
+}
+
+.practice p{
+  font-size:17px;
+  line-height:1.8;
+}
+
+/* BUTTONS */
+.buttons{
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+.btn{
+  display:inline-block;
+  padding:14px 25px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.btn-dark{
+  background:#111827;
+  color:white;
+}
+
+.btn-light{
+  background:white;
+  color:#16a34a;
+}
+
+.btn:hover{
+  transform:scale(1.05);
+}
+
+@media(max-width:600px){
+  .header h1{font-size:28px;}
+  .title{font-size:22px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>English Learning App</h1>
+    <p>Lesson 5 - Food & Restaurant</p>
+  </div>
+
+  <div class="content">
+
+    <!-- IMPORTANT WORDS -->
+    <h2 class="title">Important Words</h2>
+
+    <div class="grid">
+
+      <div class="card"><div class="eng">Food</div><div class="bn">খাবার</div></div>
+      <div class="card"><div class="eng">Eat</div><div class="bn">খাওয়া</div></div>
+      <div class="card"><div class="eng">Drink</div><div class="bn">পান করা</div></div>
+      <div class="card"><div class="eng">Restaurant</div><div class="bn">রেস্তোরাঁ</div></div>
+      <div class="card"><div class="eng">Menu</div><div class="bn">মেনু</div></div>
+      <div class="card"><div class="eng">Hungry</div><div class="bn">ক্ষুধার্ত</div></div>
+      <div class="card"><div class="eng">Order</div><div class="bn">অর্ডার করা</div></div>
+      <div class="card"><div class="eng">Delicious</div><div class="bn">সুস্বাদু</div></div>
+
+    </div>
+
+    <!-- CONVERSATION -->
+    <h2 class="title">Real Restaurant Conversation</h2>
+
+    <div class="chat">
+
+      <p><b>A:</b> I am very <b>hungry</b>. I want to <b>eat food</b>.</p>
+
+      <p><b>B:</b> Let’s go to a <b>restaurant</b>. You can <b>eat</b> and <b>drink</b> there.</p>
+
+      <p><b>A:</b> Can I see the <b>menu</b>?</p>
+
+      <p><b>B:</b> Yes, you can <b>order food</b> from the menu.</p>
+
+      <p><b>A:</b> I want to <b>order</b> rice and chicken. This food looks <b>delicious</b>.</p>
+
+      <p><b>B:</b> Good choice. What do you want to <b>drink</b>?</p>
+
+      <p><b>A:</b> I want a cold drink.</p>
+
+      <p><b>B:</b> Your food will be ready soon in the restaurant.</p>
+
+      <p><b>A:</b> Thank you. I will <b>eat</b> now.</p>
+
+    </div>
+
+    <!-- PRACTICE -->
+    <div class="practice">
+
+      <h2>Practice Time</h2>
+
+      <p>
+        1. I am hungry and I want food <br>
+        2. I want to eat in a restaurant <br>
+        3. Can I see the menu? <br>
+        4. I want to order food and drink <br>
+        5. This food is delicious
+      </p>
+
+      <div class="buttons">
+
+        <a href="lesson4.html" class="btn btn-dark">← Lesson 4</a>
+        <a href="lesson6.html" class="btn btn-light">Lesson 6 →</a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

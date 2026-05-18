@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English Learning App - Lesson 9</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  background: linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+/* APP */
+.app{
+  width:100%;
+  max-width:1000px;
+  background:white;
+  border-radius:25px;
+  overflow:hidden;
+  box-shadow:0 25px 60px rgba(0,0,0,0.5);
+}
+
+/* HEADER */
+.header{
+  background: linear-gradient(135deg,#ef4444,#f97316,#f59e0b);
+  color:white;
+  text-align:center;
+  padding:50px 30px;
+}
+
+.header h1{font-size:40px;}
+.header p{margin-top:10px;opacity:0.9;}
+
+/* CONTENT */
+.content{
+  padding:35px;
+}
+
+.title{
+  font-size:28px;
+  margin-bottom:20px;
+  color:#111827;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:15px;
+  margin-bottom:30px;
+}
+
+.card{
+  background:#fff7ed;
+  padding:18px;
+  border-radius:16px;
+  border:1px solid #fed7aa;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.eng{
+  font-size:22px;
+  font-weight:700;
+  color:#ea580c;
+}
+
+.bn{
+  margin-top:5px;
+  font-size:15px;
+  color:#334155;
+}
+
+/* CHAT */
+.chat{
+  background: linear-gradient(135deg,#f0fdf4,#dcfce7);
+  padding:25px;
+  border-radius:20px;
+  margin-bottom:30px;
+  border:1px solid #bbf7d0;
+}
+
+.chat p{
+  font-size:18px;
+  margin:10px 0;
+  line-height:1.6;
+}
+
+/* PRACTICE */
+.practice{
+  background: linear-gradient(135deg,#22c55e,#16a34a);
+  color:white;
+  padding:30px;
+  border-radius:20px;
+}
+
+.practice h2{
+  font-size:30px;
+  margin-bottom:10px;
+}
+
+.practice p{
+  font-size:17px;
+  line-height:1.8;
+}
+
+/* BUTTONS */
+.buttons{
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+.btn{
+  display:inline-block;
+  padding:14px 25px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.btn-dark{background:#111827;color:white;}
+.btn-light{background:white;color:#16a34a;}
+
+.btn:hover{transform:scale(1.05);}
+
+@media(max-width:600px){
+  .header h1{font-size:28px;}
+  .title{font-size:22px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>English Learning App</h1>
+    <p>Lesson 9 - Health & Body</p>
+  </div>
+
+  <div class="content">
+
+    <!-- IMPORTANT WORDS -->
+    <h2 class="title">Important Words</h2>
+
+    <div class="grid">
+
+      <div class="card"><div class="eng">Body</div><div class="bn">শরীর</div></div>
+      <div class="card"><div class="eng">Head</div><div class="bn">মাথা</div></div>
+      <div class="card"><div class="eng">Hand</div><div class="bn">হাত</div></div>
+      <div class="card"><div class="eng">Leg</div><div class="bn">পা</div></div>
+      <div class="card"><div class="eng">Eye</div><div class="bn">চোখ</div></div>
+      <div class="card"><div class="eng">Doctor</div><div class="bn">ডাক্তার</div></div>
+      <div class="card"><div class="eng">Sick</div><div class="bn">অসুস্থ</div></div>
+      <div class="card"><div class="eng">Healthy</div><div class="bn">সুস্থ</div></div>
+
+    </div>
+
+    <!-- CONVERSATION -->
+    <h2 class="title">Simple Health Conversation</h2>
+
+    <div class="chat">
+
+      <p><b>A:</b> My <b>head</b> is hurting.</p>
+
+      <p><b>B:</b> Are you <b>sick</b>?</p>
+
+      <p><b>A:</b> Yes, I am a little <b>sick</b>.</p>
+
+      <p><b>B:</b> You should go to a <b>doctor</b>.</p>
+
+      <p><b>A:</b> My <b>hand</b> and <b>leg</b> are also weak.</p>
+
+      <p><b>B:</b> Drink water and stay <b>healthy</b>.</p>
+
+      <p><b>A:</b> My <b>eye</b> is also tired.</p>
+
+      <p><b>B:</b> Take rest and close your eyes.</p>
+
+      <p><b>A:</b> I want to be <b>healthy</b> again.</p>
+
+      <p><b>B:</b> You will be healthy soon.</p>
+
+    </div>
+
+    <!-- PRACTICE -->
+    <div class="practice">
+
+      <h2>Practice Time</h2>
+
+      <p>
+        1. My head hurts <br>
+        2. I am sick <br>
+        3. I go to doctor <br>
+        4. I want to be healthy <br>
+        5. My body is strong
+      </p>
+
+      <div class="buttons">
+
+        <a href="lesson8.html" class="btn btn-dark">← Lesson 8</a>
+        <a href="lesson10.html" class="btn btn-light">Lesson 10 →</a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

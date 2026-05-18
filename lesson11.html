@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English Learning App - Lesson 11</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  background: linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+/* APP */
+.app{
+  width:100%;
+  max-width:1000px;
+  background:white;
+  border-radius:25px;
+  overflow:hidden;
+  box-shadow:0 25px 60px rgba(0,0,0,0.5);
+}
+
+/* HEADER */
+.header{
+  background: linear-gradient(135deg,#f97316,#ef4444,#f59e0b);
+  color:white;
+  text-align:center;
+  padding:50px 30px;
+}
+
+.header h1{font-size:40px;}
+.header p{margin-top:10px;opacity:0.9;}
+
+/* CONTENT */
+.content{
+  padding:35px;
+}
+
+.title{
+  font-size:28px;
+  margin-bottom:20px;
+  color:#111827;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:15px;
+  margin-bottom:30px;
+}
+
+.card{
+  background:#fff7ed;
+  padding:18px;
+  border-radius:16px;
+  border:1px solid #fed7aa;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.eng{
+  font-size:22px;
+  font-weight:700;
+  color:#ea580c;
+}
+
+.bn{
+  margin-top:5px;
+  font-size:15px;
+  color:#334155;
+}
+
+/* CHAT */
+.chat{
+  background: linear-gradient(135deg,#f0fdf4,#dcfce7);
+  padding:25px;
+  border-radius:20px;
+  margin-bottom:30px;
+  border:1px solid #bbf7d0;
+}
+
+.chat p{
+  font-size:18px;
+  margin:10px 0;
+  line-height:1.6;
+}
+
+/* PRACTICE */
+.practice{
+  background: linear-gradient(135deg,#22c55e,#16a34a);
+  color:white;
+  padding:30px;
+  border-radius:20px;
+}
+
+.practice h2{
+  font-size:30px;
+  margin-bottom:10px;
+}
+
+.practice p{
+  font-size:17px;
+  line-height:1.8;
+}
+
+/* BUTTONS */
+.buttons{
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+.btn{
+  display:inline-block;
+  padding:14px 25px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.btn-dark{background:#111827;color:white;}
+.btn-light{background:white;color:#16a34a;}
+
+.btn:hover{transform:scale(1.05);}
+
+@media(max-width:600px){
+  .header h1{font-size:28px;}
+  .title{font-size:22px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>English Learning App</h1>
+    <p>Lesson 11 - Market & Buying</p>
+  </div>
+
+  <div class="content">
+
+    <!-- IMPORTANT WORDS -->
+    <h2 class="title">Important Words</h2>
+
+    <div class="grid">
+
+      <div class="card"><div class="eng">Market</div><div class="bn">বাজার</div></div>
+      <div class="card"><div class="eng">Buy</div><div class="bn">কেনা</div></div>
+      <div class="card"><div class="eng">Sell</div><div class="bn">বিক্রি</div></div>
+      <div class="card"><div class="eng">Price</div><div class="bn">দাম</div></div>
+      <div class="card"><div class="eng">Shop</div><div class="bn">দোকান</div></div>
+      <div class="card"><div class="eng">Money</div><div class="bn">টাকা</div></div>
+      <div class="card"><div class="eng">Cheap</div><div class="bn">সস্তা</div></div>
+      <div class="card"><div class="eng">Cost</div><div class="bn">খরচ</div></div>
+
+    </div>
+
+    <!-- CONVERSATION -->
+    <h2 class="title">Market Conversation</h2>
+
+    <div class="chat">
+
+      <p><b>A:</b> I go to the <b>market</b> every day.</p>
+
+      <p><b>B:</b> Yes, I also go to the market.</p>
+
+      <p><b>A:</b> I want to <b>buy</b> fruits.</p>
+
+      <p><b>B:</b> What do you want to buy?</p>
+
+      <p><b>A:</b> I want to buy apples and bananas.</p>
+
+      <p><b>B:</b> What is the <b>price</b>?</p>
+
+      <p><b>A:</b> The price is low, it is <b>cheap</b>.</p>
+
+      <p><b>B:</b> Good, I also want to buy some food.</p>
+
+      <p><b>A:</b> I give <b>money</b> to the shop.</p>
+
+      <p><b>B:</b> Yes, we use money to buy things.</p>
+
+      <p><b>A:</b> The shop is very good and clean.</p>
+
+    </div>
+
+    <!-- PRACTICE -->
+    <div class="practice">
+
+      <h2>Practice Time</h2>
+
+      <p>
+        1. I go to market <br>
+        2. I want to buy fruits <br>
+        3. The price is cheap <br>
+        4. I give money <br>
+        5. The shop is good
+      </p>
+
+      <div class="buttons">
+
+        <a href="lesson10.html" class="btn btn-dark">← Lesson 10</a>
+        <a href="lesson12.html" class="btn btn-light">Lesson 12 →</a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

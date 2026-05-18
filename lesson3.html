@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English Learning App - Lesson 3</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  background: linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+/* APP */
+.app{
+  width:100%;
+  max-width:1000px;
+  background:white;
+  border-radius:25px;
+  overflow:hidden;
+  box-shadow:0 25px 60px rgba(0,0,0,0.5);
+}
+
+/* HEADER */
+.header{
+  background: linear-gradient(135deg,#f97316,#ef4444,#ec4899);
+  color:white;
+  text-align:center;
+  padding:50px 30px;
+}
+
+.header h1{
+  font-size:40px;
+}
+
+.header p{
+  margin-top:10px;
+  opacity:0.9;
+}
+
+/* CONTENT */
+.content{
+  padding:35px;
+}
+
+.title{
+  font-size:28px;
+  margin-bottom:20px;
+  color:#111827;
+}
+
+/* WORD GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:15px;
+  margin-bottom:30px;
+}
+
+.card{
+  background:#fff7ed;
+  padding:18px;
+  border-radius:16px;
+  border:1px solid #fed7aa;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.eng{
+  font-size:24px;
+  font-weight:700;
+  color:#f97316;
+}
+
+.bn{
+  margin-top:5px;
+  font-size:16px;
+  color:#334155;
+}
+
+/* CONVERSATION */
+.chat{
+  background:#ecfeff;
+  padding:25px;
+  border-radius:20px;
+  margin-bottom:30px;
+}
+
+.chat p{
+  font-size:19px;
+  margin:12px 0;
+}
+
+/* PRACTICE */
+.practice{
+  background: linear-gradient(135deg,#3b82f6,#6366f1);
+  color:white;
+  padding:30px;
+  border-radius:20px;
+}
+
+.practice h2{
+  font-size:30px;
+  margin-bottom:10px;
+}
+
+.practice p{
+  font-size:18px;
+  line-height:1.8;
+}
+
+/* BUTTONS */
+.buttons{
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+.btn{
+  display:inline-block;
+  padding:14px 25px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.btn-dark{
+  background:#111827;
+  color:white;
+}
+
+.btn-light{
+  background:white;
+  color:#3b82f6;
+}
+
+.btn:hover{
+  transform:scale(1.05);
+}
+
+@media(max-width:600px){
+  .header h1{font-size:28px;}
+  .title{font-size:22px;}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+  <div class="header">
+    <h1>English Learning App</h1>
+    <p>Lesson 3 - Real Daily Conversation</p>
+  </div>
+
+  <div class="content">
+
+    <h2 class="title">Important Words</h2>
+
+    <div class="grid">
+
+      <div class="card"><div class="eng">Need</div><div class="bn">প্রয়োজন</div></div>
+      <div class="card"><div class="eng">Want</div><div class="bn">চাই</div></div>
+      <div class="card"><div class="eng">Go</div><div class="bn">যাওয়া</div></div>
+      <div class="card"><div class="eng">Come</div><div class="bn">আসা</div></div>
+      <div class="card"><div class="eng">Eat</div><div class="bn">খাওয়া</div></div>
+      <div class="card"><div class="eng">Drink</div><div class="bn">পান করা</div></div>
+      <div class="card"><div class="eng">Help</div><div class="bn">সাহায্য</div></div>
+      <div class="card"><div class="eng">Here</div><div class="bn">এখানে</div></div>
+
+    </div>
+
+    <h2 class="title">Real Natural Conversation</h2>
+
+    <div class="chat">
+
+      <p><b>A:</b> I need water</p>
+      <p><b>B:</b> Here is water</p>
+
+      <p><b>A:</b> I am hungry</p>
+      <p><b>B:</b> Eat food</p>
+
+      <p><b>A:</b> I want to go home</p>
+      <p><b>B:</b> Ok, go home</p>
+
+      <p><b>A:</b> Please help me</p>
+      <p><b>B:</b> Yes, I will help you</p>
+
+      <p><b>A:</b> Thank you</p>
+      <p><b>B:</b> You are welcome</p>
+
+      <p><b>A:</b> Come here</p>
+      <p><b>B:</b> Ok</p>
+
+    </div>
+
+    <div class="practice">
+
+      <h2>Practice Time</h2>
+
+      <p>
+        1. Say: I need water <br>
+        2. Say: I am hungry <br>
+        3. Say: I want to go home <br>
+        4. Say: Please help me <br>
+        5. Write: I want food and water
+      </p>
+
+      <div class="buttons">
+
+        <a href="lesson2.html" class="btn btn-dark">← Lesson 2</a>
+        <a href="lesson4.html" class="btn btn-light">Lesson 4 →</a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
